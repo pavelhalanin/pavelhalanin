@@ -4,7 +4,7 @@ Pavel Halanin
 
 <table>
     <tr>
-        <td rowspan="5">
+        <td rowspan="6">
             <img src="./assets/name/favicon_144.png" />
         </td>
         <td>
@@ -13,12 +13,12 @@ Pavel Halanin
     </tr>
     <tr>
         <td>
-            <div>1) JS/FE Pre-School 2026 Q1 (stage 0)</div>
+            <div>1) JS/FE Pre-School 2026 Q1</div>
         </td>
     </tr>
     <tr>
         <td>
-            <div>2) React 2026 Q2 (stage 3)</div>
+            <div>2) React 2026 Q2</div>
             <a target="_blank" href="https://app.rs.school/certificate/sbwv7urx">
                 <img width="300" src="./upload/sbwv7urx.jpg" >
             </a>
@@ -26,7 +26,7 @@ Pavel Halanin
     </tr>
     <tr>
         <td>
-            <div>3) JS/FE Summer bootcamp 2026Q2 (stage 0.5)</div>
+            <div>3) JS/FE Summer bootcamp 2026Q2</div>
             <a target="_blank" href="https://app.rs.school/certificate/zqp3ydoz">
                 <img width="300" src="./upload/zqp3ydoz.jpg" >
             </a>
@@ -34,7 +34,12 @@ Pavel Halanin
     </tr>
     <tr>
         <td>
-            <div>4) Full-Stack JavaScript 2026 Q3 (stage 1)</div>
+            <div>4) Full-Stack JavaScript 2026 Q3</div>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div>5) React 2026 Q4</div>
         </td>
     </tr>
 </table>
@@ -43,7 +48,7 @@ Pavel Halanin
 
 Middle Software Engineer
 
-Work Experience 3.5 year
+Experience 7.7 year = 3.7 year (work experience) + 4 year (education).
 
 (JavaScript, React, React Native, Next.js, Node.js, NestJS, PHP, REST API, SwaggerUI, Docker, Git)
 
@@ -91,20 +96,20 @@ Software Engineer with 3 years of commercial experience, graduated with honors i
 
 - programming languages: JavaScript, PHP8, SQL, TypeScript
 - frameworks: React, ReactNative, NextJS, NestJS
-- state manager: Zustand
+- state manager: Zustand, ReactTextContext
 - methodologies: ARIS, UML
-- version control systems: Git, SVN, GitHub, GitLab
-- IDE: VS Code
-- Package Managers: npm, yarn
+- version control systems: SVN, Git, GitHub, GitLab
+- IDE: VS Code, VS Codium
+- NodeJS Package Managers: npm, yarn, pnpm
 - Debugging Tools: Chrome DevTools
 - Operating Systems: Windows, Linux
-- API Testing: Postman, SwaggerUI
+- API Testing: SwaggerUI, OpenAPI, Postman 
 - Markup & Documentation Languages: HTML5, CSS3, MarkDown, LaTeX, JSON
 - Databases: MySQL, Oracle, SQLite, DBF, Supabase
 - Containers & Virtualization: Docker, docker-compose
 - Design: Figma, Photopea, Adobe Photoshop
 - Hosting & Server Management: cPanel, ISPmanager, Hoster.by, Login.by
-- AI & Local Models: Ollama
+- AI & Local Models: Ollama, OpenCode, Pi
 - DevOps & Infrastructure: Apache, WAMP, nginx
 
 ## 5. Code Examples
@@ -121,7 +126,7 @@ function getCardId(value) {
 }
 ```
 
-## 6. Work Experience (3.5 year)
+## 6. Work Experience (3.7 year = 1.0 + 0.7 + 2.0 + present)
 
 <table>
     <tr>
@@ -129,7 +134,7 @@ function getCardId(value) {
         <td width="800"></td>
     </tr>
     <tr>
-        <th colspan="2" align="left">ZAO ATLANT, Minsk (2.5 year)</th>
+        <th colspan="2" align="left">ZAO ATLANT, Minsk (2.7 year = 0.7 + 2.0 + present)</th>
     </tr>
     <tr>
         <td rowspan="2">
@@ -219,15 +224,27 @@ function getCardId(value) {
     </tr>
     <tr>
         <th colspan="2" align="left">
-            RS School, Online (0.5 year)
+            RS School, Online (1 year)
         </th>
     </tr>
-    <tr>
-        <td rowspan="3">
+        <tr>
+        <td rowspan="5">
             <img src="./assets/courses/rolling-scopes-school.png" alt="">
         </td>
         <td>
-            <div><b>[Stage 0.5] JS/FE Summer bootcamp 2026Q2</b></div>
+            <div><b>React 2026 Q4</b></div>
+            <div>07.12.2026 - 12.02.2026</div>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><b>Full-Stack JavaScript 2026 Q3</b></div>
+            <div>08.09.2026 - 04.12.2026</div>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><b>JS/FE Summer bootcamp 2026Q2</b></div>
             <div>01.06.2026 - 03.09.2026</div>
             <div>
                 <a target="_blank" href="https://app.rs.school/certificate/zqp3ydoz">
@@ -238,7 +255,7 @@ function getCardId(value) {
     </tr>
     <tr>
         <td>
-            <div><b>[Stage 3] React 2026 Q2</b></div>
+            <div><b>React 2026 Q2</b></div>
             <div>27.04.2026 - 21.07.2026</div>
             <div>
                 <a target="_blank" href="https://app.rs.school/certificate/sbwv7urx">
@@ -249,7 +266,7 @@ function getCardId(value) {
     </tr>
     <tr>
         <td>
-            <div><b>[Stage 0] JS/FE Pre-School 2026 Q1</b></div>
+            <div><b>JS/FE Pre-School 2026 Q1</b></div>
             <div>16.03.2026 - 08.05.2026</div>
         </td>
     </tr>
