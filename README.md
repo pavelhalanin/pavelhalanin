@@ -205,6 +205,7 @@ function getCardId(value) {
     <tr>
         <td>
             <div>Diploma of Higher Education with Honors</div>
+            <div>Average score: 9.1 / 10</div>
             <div>
                 Specialty: Information Technology Software (Программное обеспечение информационных технологий)
             </div>
